@@ -1,0 +1,13 @@
+# صور الصفحة — مصادر ورخص
+
+كل الصور توضيحية (stock) من ويكيميديا كومنز برخص حرة، ومش صور المطعم.
+
+- `img/kebab.jpg` — File:Kebab Gerashi.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/wiki/User:Standardwhale" title="User:Standardwhale">Amin Noubahar</a> — https://commons.wikimedia.org/wiki/File:Kebab_Gerashi.jpg
+- `img/lamb_chops.jpg` — File:Freshippo grilled lamb chops.jpg — CC0 — <a href="//commons.wikimedia.org/wiki/User:Fumikas_Sagisavas" title="User:Fumikas Sagisavas">Fumikas Sagisavas</a> — https://commons.wikimedia.org/wiki/File:Freshippo_grilled_lamb_chops.jpg
+- `img/chicken_grill.jpg` — File:Barbecued chicken drumsticks-01.jpg — CC BY 2.0 — <a rel="nofollow" class="external text" href="https://www.flickr.com/people/22863752@N06">Diana</a> from Pennsylvania US — https://commons.wikimedia.org/wiki/File:Barbecued_chicken_drumsticks-01.jpg
+- `img/pigeon.jpg` — File:120820111243ت.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:Dede_Elfeky&amp;action=edit&amp;redlink=1" class="new" title="Us — https://commons.wikimedia.org/wiki/File:120820111243%D8%AA.jpg
+- `img/tagine.jpg` — File:African Dinner-01.jpg — CC BY 2.0 — <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/87542849@N00">Kimberly Vardeman</a> — https://commons.wikimedia.org/wiki/File:African_Dinner-01.jpg
+- `img/mahshi.jpg` — File:Liat Portal for Foodie Disorder - Stuffed grape leaves (dolma) from San Francisco farmers market.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:HaJunkiyada&amp;action=edit&amp;redlink=1" class="new" title="Us — https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Stuffed_grape_leaves_(dolma)_from_San_Francisco_farmers_market.jpg
+- `img/fish_grill.jpg` — File:01 Food in Gran Canaria - fish and seafood mixed grill plate.jpg — CC BY 3.0 — Marek Ślusarczyk (<a href="//commons.wikimedia.org/wiki/User:Tupungato" title="User:Tupungato">Tupungato</a>) <a rel="no — https://commons.wikimedia.org/wiki/File:01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg
+- `img/rice.jpg` — File:Chicken Masala, Goat Masala, Dal, Cabbage, Pulao Rice - Zam Zam (2117149162).jpg — CC BY-SA 2.0 — <a rel="nofollow" class="external text" href="https://www.flickr.com/people/10559879@N00">Alpha</a> from Melbourne, Aust — https://commons.wikimedia.org/wiki/File:Chicken_Masala,_Goat_Masala,_Dal,_Cabbage,_Pulao_Rice_-_Zam_Zam_(2117149162).jpg
+- `img/fatteh.jpg` — File:Hummos Fatteh.jpg — CC BY-SA 4.0 — <a href="//commons.wikimedia.org/w/index.php?title=User:%D8%B1%D8%A4%D9%89_%D8%B4%D8%A7%D9%87%D9%8A%D9%86&amp;action=edi — https://commons.wikimedia.org/wiki/File:Hummos_Fatteh.jpg
